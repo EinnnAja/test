@@ -1,0 +1,13 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background: purple;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: red;
+    color: white;
+    cursor: pointer;
+}
